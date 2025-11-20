@@ -64,4 +64,11 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+
+    // relacion de uno a muchos
+    // un usuario puede tener muchos mensajes
+    public function messages()
+    {
+        return  $this->hasMany(Message::class);
+    }
 }
