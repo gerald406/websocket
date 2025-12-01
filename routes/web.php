@@ -19,3 +19,4 @@ Route::middleware([
 
     Route::get('message', [MessageController::class,'index'])->name('message.index');
 });
+

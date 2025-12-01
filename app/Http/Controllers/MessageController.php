@@ -11,7 +11,7 @@ class MessageController extends Controller
      */
     public function index()
     {
-        return "Hola desde MessageController";
+        return view('messages.index');
     }
 
     /**
